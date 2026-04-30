@@ -1,16 +1,50 @@
-# eye_care_plus
+# 👁️ EyeCare+ Flutter App
 
-A new Flutter project.
+EyeCare+ is a Flutter-based mobile application designed to connect patients and doctors for managing eye care services on a single platform.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+- User Registration & Login (Patient / Doctor roles)
+- Role-based Dashboards
+- Doctor Appointment Queue
+- Appointment Details with Patient Reports
+- Patient Report Viewing
+- Multi-language Support (English & Hindi)
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter (Dart)
+- Material UI
+- Navigation (Navigator)
+- Localization (Multi-language support)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📱 Screens Implemented
+
+- Registration Screen
+- Login Screen
+- Doctor Dashboard
+- Appointment Queue Screen
+- Appointment Details Screen
+- Patient Report Screen
+
+## 🌍 Localization
+
+Supports:
+- English 🇬🇧
+- Hindi 🇮🇳
+
+## 📌 Project Status
+
+🚧 Currently under development  
+Future improvements include backend integration and real-time data handling.
+
+## 💡 Future Enhancements
+
+- Firebase Authentication
+- Cloud Database (Firestore)
+- Image upload for reports
+- Notifications
+
+---
+
+👩‍💻 Developed by: Sonali Das

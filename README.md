@@ -1,6 +1,6 @@
-# 👁️ EyeCare+ Flutter App
+# 👁️ eye_care_plus Flutter App
 
-EyeCare+ is a Flutter-based mobile application designed to connect patients and doctors for managing eye care services on a single platform.
+eye_care_plus is a Flutter-based mobile application designed to connect patients and doctors for managing eye care services on a single platform.
 
 ## 🚀 Features
 
